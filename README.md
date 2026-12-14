@@ -22,6 +22,10 @@ Managing large numbers of YouTube Shorts manually through the web UI is repetiti
 
 ## Installation
 
+[Download the latest extension ZIP](https://github.com/Xmon4u/Youtube-bulk-publisher/releases/latest) and extract it. Follow steps 2–5 below, selecting the folder containing `manifest.json`.
+
+To run from source instead, start here.
+
 1. Clone or download the repository:
    ```bash
    git clone https://github.com/Xmon4u/Youtube-bulk-publisher.git
@@ -74,6 +78,10 @@ Youtube-bulk-publisher/
 ```
 
 ## Changelog
+
+### v2.9.2
+
+New configurations start in Private mode. The extension checks visibility again before saving. Review any previously saved settings.
 
 ### v2.9.1
 - **Upload Detection**: Switched to strict per-file upload completion tracking (`ytcp-uploads-file-item` state). Dialogs remain open until all active uploads report completion.
