@@ -1,6 +1,6 @@
 /* ============================================================
    XMON YouTube Shorts Bulk Upload & Auto Publisher
-   Content Script v2.9.1
+   Content Script v2.9.2
    ============================================================ */
 
 (() => {
