@@ -2,9 +2,9 @@
 
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
 [![Platform](https://img.shields.io/badge/Platform-Chromium%20Extension-orange.svg)](https://github.com/Xmon4u/Youtube-bulk-publisher)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](#license)
 
-A Chromium browser extension (Manifest V3) for automating bulk video uploads and scheduled draft publishing directly inside YouTube Studio.
+Queue videos and Shorts for bulk upload in YouTube Studio. This Manifest V3 Chrome extension also lets you publish saved drafts in batches with a selected visibility.
 
 ## Overview
 
