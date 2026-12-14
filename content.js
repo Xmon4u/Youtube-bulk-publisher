@@ -362,7 +362,7 @@
     
     // Draft publisher config (preserved from v1)
     config: {
-      visibility: 'PUBLIC',
+      visibility: 'PRIVATE',
       notMadeForKids: true,
       autoScroll: true,
       autoPublishDrafts: true,
@@ -1046,11 +1046,13 @@
 
     if (!visRadio) throw new Error(`Could not find ${targetVisibility} radio button`);
 
-    const isVisChecked = visRadio.getAttribute('aria-checked') === 'true' || visRadio.checked;
-    if (!isVisChecked) {
-      clickElement(visRadio);
-      await sleep(300);
-    }
+    const confirmed = () => {
+      if (!visRadio.isConnected || !isElementVisible(visRadio)) return false;
+      const aria = visRadio.getAttribute('aria-checked');
+      return aria === null ? visRadio.checked === true : aria === 'true';
+    };
+    if (!confirmed()) clickElement(visRadio);
+    if (!await waitFor(confirmed, 3000)) throw new Error('Cannot confirm visibility');
 
     // Step 6: Click Save/Publish/Done
     const doneBtn = await waitFor(() => {
@@ -1060,6 +1062,7 @@
     }, 8000);
 
     if (!doneBtn) throw new Error('Publish/Done button remained disabled or was not found');
+    if (!confirmed()) throw new Error('Visibility changed before save');
     clickElement(doneBtn);
     await sleep(800);
 

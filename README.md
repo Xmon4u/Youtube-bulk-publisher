@@ -51,7 +51,7 @@ Settings are available in the **Config** tab:
 
 | Setting | Options | Default | Description |
 |---|---|---|---|
-| Visibility | Public / Unlisted / Private | Public | Privacy state applied when publishing |
+| Visibility | Public / Unlisted / Private | Private | Check saved settings before publishing. Studio must confirm the selection before saving. |
 | Batch Size | 5 / 10 / 15 | 15 | Number of files uploaded per batch |
 | Made for Kids | Yes / No | No | Audience compliance flag |
 | Auto-Publish Drafts | Enabled / Disabled | Enabled | Automatically publish after upload finishes |
